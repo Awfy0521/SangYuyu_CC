@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: #1a1a2e;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+  user-select: none;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 20px;
+}
+
+.mode-label {
+  font-size: 18px;
+  font-weight: 600;
+  color: #e94560;
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+
+.mode-label.break {
+  color: #0f3460;
+}
+
+.timer-container {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 10px 0;
+}
+
+.progress-ring {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.progress-ring__bg {
+  fill: none;
+  stroke: #16213e;
+  stroke-width: 8;
+}
+
+.progress-ring__circle {
+  fill: none;
+  stroke: #e94560;
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-dasharray: 565.49;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 1s linear;
+}
+
+.progress-ring__circle.break {
+  stroke: #0f3460;
+}
+
+.timer-display {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #fff;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #fff;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-start {
+  background: #e94560;
+}
+
+.btn-start:hover:not(:disabled) {
+  background: #c73b54;
+}
+
+.btn-pause {
+  background: #533483;
+}
+
+.btn-pause:hover:not(:disabled) {
+  background: #422a6a;
+}
+
+.btn-reset {
+  background: #16213e;
+}
+
+.btn-reset:hover:not(:disabled) {
+  background: #0f3460;
+}
+
+.cycle-info {
+  font-size: 13px;
+  color: #888;
+  margin-top: 6px;
+}
