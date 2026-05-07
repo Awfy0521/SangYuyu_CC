@@ -4,7 +4,7 @@ const path = require('path');
 function createWindow() {
   const win = new BrowserWindow({
     width: 320,
-    height: 480,
+    height: 560,
     resizable: false,
     frame: true,
     alwaysOnTop: false,

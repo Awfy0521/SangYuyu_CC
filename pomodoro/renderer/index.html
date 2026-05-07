@@ -8,23 +8,40 @@
 </head>
 <body>
   <div id="app">
-    <div class="mode-label" id="mode-label">工作时间</div>
-
-    <div class="timer-container">
-      <svg class="progress-ring" viewBox="0 0 200 200">
-        <circle class="progress-ring__bg" cx="100" cy="100" r="90" />
-        <circle class="progress-ring__circle" id="progress-circle" cx="100" cy="100" r="90" />
-      </svg>
-      <div class="timer-display" id="timer-display">25:00</div>
+    <!-- 列表视图 -->
+    <div id="list-view">
+      <div class="list-header">
+        <h2 class="list-title">我的番茄钟</h2>
+        <button class="btn btn-new" id="btn-new">+ 新建</button>
+      </div>
+      <div class="timer-list" id="timer-list"></div>
     </div>
 
-    <div class="controls">
-      <button class="btn btn-start" id="btn-start">开始</button>
-      <button class="btn btn-pause" id="btn-pause" disabled>暂停</button>
-      <button class="btn btn-reset" id="btn-reset">重置</button>
-    </div>
+    <!-- 计时器视图 -->
+    <div id="timer-view" class="hidden">
+      <button class="btn btn-back" id="btn-back">&larr; 返回列表</button>
+      <div class="mode-label" id="mode-label">工作时间</div>
 
-    <div class="cycle-info" id="cycle-info">第 1 个番茄</div>
+      <div class="task-input-wrap">
+        <input type="text" id="task-input" class="task-input" placeholder="输入当前任务..." maxlength="50">
+      </div>
+
+      <div class="timer-container">
+        <svg class="progress-ring" viewBox="0 0 200 200">
+          <circle class="progress-ring__bg" cx="100" cy="100" r="90" />
+          <circle class="progress-ring__circle" id="progress-circle" cx="100" cy="100" r="90" />
+        </svg>
+        <div class="timer-display" id="timer-display">25:00</div>
+      </div>
+
+      <div class="controls">
+        <button class="btn btn-start" id="btn-start">开始</button>
+        <button class="btn btn-pause" id="btn-pause" disabled>暂停</button>
+        <button class="btn btn-reset" id="btn-reset">重置</button>
+      </div>
+
+      <div class="cycle-info" id="cycle-info">第 1 个番茄</div>
+    </div>
   </div>
 
   <script src="app.js"></script>
